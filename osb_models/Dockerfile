@@ -1,8 +1,7 @@
 #
 # A Docker image containing a number of core models from Open Source Brain
 #
-# This image extends the basic "simulationx" image by adding support
-# for libraries required for OSB models
+# This image extends the "osb" image by cloning a number of OSB projects, mainly from https://github.com/OpenSourceBrain
 #
 
 # Version from Dockerhub
@@ -11,7 +10,8 @@
 # Local build
 FROM neuralensemble/osb                                  
 
-MAINTAINER p.gleeson@gmail.com
+LABEL org.opencontainers.image.authors="p.gleeson@gmail.com"
+LABEL org.opencontainers.image.description="A Docker image for running neuronal models from Open Source Brain. This image extends the osb image by cloning a number of OSB projects, mainly from https://github.com/OpenSourceBrain"
 
 USER root
 
