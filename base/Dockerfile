@@ -2,7 +2,7 @@
 # A base Docker image for Python-based computational neuroscience and neurophysiology
 #
 
-FROM neurodebian:jammy
+FROM neurodebian:noble
 LABEL org.opencontainers.image.authors="andrew.davison@unic.cnrs-gif.fr,p.gleeson@gmail.com"
 LABEL org.opencontainers.image.description="A base Docker image for Python-based computational neuroscience and neurophysiology"
 
