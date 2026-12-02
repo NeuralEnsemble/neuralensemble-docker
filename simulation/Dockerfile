@@ -38,7 +38,9 @@ ENV PATH=$PATH:$VENV/bin
 
 #### Install PyNN
 
-RUN $VENV/bin/pip install PyNN==$PYNN_VER
+#########RUN $VENV/bin/pip install PyNN==$PYNN_VER
+RUN $VENV/bin/pip install git+https://github.com/pgleeson/PyNN # temp install pynn 0.14 for neuroml
+
 RUN cd /home/docker/env/neurosci/lib/python3.12/site-packages/pyNN/neuron/nmodl; nrnivmodl; cd -
 
 
